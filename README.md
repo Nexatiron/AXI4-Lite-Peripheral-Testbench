@@ -2,6 +2,8 @@
 
 Synthesizable, parameterizable AMBA AXI4-Lite slave peripheral combining a **GPIO controller** and a **32-bit prescaled Timer/PWM core**, paired with a self-checking SystemVerilog testbench and runtime AXI4-Lite protocol checker.
 
+**Result:** 856 checks pass, with 0 failures and 0 AXI4-Lite protocol errors.
+
 ## Repository Structure
 
 ```text
